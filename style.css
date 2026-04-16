@@ -1,0 +1,838 @@
+/* Row of three cards for controls/details */
+.details-row {
+    display: flex;
+    flex-direction: row;
+    gap: 32px;
+    justify-content: center;
+    align-items: stretch;
+    margin-bottom: 36px;
+}
+.details-row .card {
+    flex: 1 1 0;
+    min-width: 240px;
+    max-width: 340px;
+}
+@media (max-width: 1100px) {
+    .details-row {
+        flex-direction: column;
+        gap: 24px;
+        align-items: stretch;
+    }
+}
+/* Dashboard Grid Layout for Ambulance Tracking System */
+.dashboard-grid {
+    display: grid;
+    grid-template-rows: auto 1fr;
+    grid-template-columns: 1fr;
+    gap: 36px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 48px 2vw 32px 2vw;
+    box-sizing: border-box;
+}
+.dashboard-row {
+    width: 100%;
+    display: flex;
+    gap: 36px;
+}
+.dashboard-row-top {
+    justify-content: center;
+    align-items: flex-start;
+}
+.dashboard-row-bottom {
+    justify-content: center;
+    align-items: flex-start;
+}
+.full-width-card {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+.details-card, .notifications-card {
+    flex: 1 1 0;
+    min-width: 320px;
+    max-width: 520px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.notifications-card {
+    max-width: 520px;
+}
+@media (max-width: 1100px) {
+    .dashboard-grid {
+        padding: 24px 2vw;
+        gap: 24px;
+    }
+    .dashboard-row {
+        flex-direction: column;
+        gap: 24px;
+        align-items: stretch;
+    }
+    .full-width-card {
+        max-width: 100vw;
+    }
+    .details-card, .notifications-card {
+        max-width: 100vw;
+        min-width: 0;
+    }
+}
+
+.main-header {
+    background: linear-gradient(90deg, #ff1e1e 0%, #d32f2f 100%);
+    color: #fff;
+    text-align: center;
+    padding: 38px 0 32px 0;
+    box-shadow: 0 4px 24px rgba(211,47,47,0.13);
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+    margin-bottom: 18px;
+}
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+}
+.header-icon {
+    width: 72px;
+    height: 72px;
+    margin-right: 12px;
+    filter: drop-shadow(0 2px 8px rgba(0,0,0,0.10));
+}
+.header-title {
+    font-size: 2.7rem;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.10);
+}
+
+.dashboard {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 36px;
+    padding: 48px 2vw 32px 2vw;
+    max-width: 1200px;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+.left-panel, .center-panel, .right-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    flex: 1 1 320px;
+    min-width: 300px;
+    max-width: 340px;
+    align-items: center;
+}
+.center-panel {
+    flex: 2 1 500px;
+    min-width: 350px;
+    max-width: 480px;
+    align-items: center;
+}
+
+.card {
+    background: #fff;
+    border-radius: 22px;
+    box-shadow: 0 6px 32px rgba(211,47,47,0.10), 0 2px 8px rgba(60,72,88,0.08);
+    padding: 32px 28px 24px 28px;
+    margin-bottom: 0;
+    transition: box-shadow 0.2s, transform 0.2s;
+    border: 1.5px solid #ececec;
+    width: 100%;
+    max-width: 340px;
+    box-sizing: border-box;
+}
+.card:hover {
+    box-shadow: 0 12px 40px rgba(211,47,47,0.13), 0 4px 16px rgba(60,72,88,0.10);
+    transform: translateY(-2px) scale(1.01);
+}
+.card h2 {
+    margin-top: 0;
+    font-size: 1.25rem;
+    margin-bottom: 18px;
+    color: #d32f2f;
+    letter-spacing: 0.5px;
+    font-weight: 700;
+}
+
+.report-card button, .comms-card button {
+    margin-bottom: 14px;
+    padding: 14px 0;
+    width: 100%;
+    background: #d32f2f;
+    color: #fff;
+    border: none;
+    border-radius: 18px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(211,47,47,0.10);
+    transition: background 0.2s, box-shadow 0.2s, transform 0.2s;
+    letter-spacing: 0.5px;
+}
+.report-card button:hover, .comms-card button:hover {
+    background: #b71c1c;
+    box-shadow: 0 4px 16px rgba(211,47,47,0.13);
+    transform: translateY(-1px) scale(1.03);
+}
+
+.location-input {
+    margin-top: 14px;
+    width: 100%;
+}
+.location-input label {
+    font-weight: 600;
+    margin-right: 8px;
+    color: #1e293b;
+}
+.location-input input {
+    border: 2px solid #ececec;
+    border-radius: 14px;
+    padding: 12px 18px;
+    font-size: 1.1rem;
+    width: 100%;
+    background: #f7f7fa;
+    color: #d32f2f;
+    transition: border 0.2s;
+    margin-top: 8px;
+}
+.location-input input:focus {
+    border: 2px solid #d32f2f;
+    outline: none;
+}
+
+#ambulanceStatus, #hospitalStatus {
+    font-size: 1.13rem;
+    color: #374151;
+    font-weight: 500;
+}
+
+#notifications {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+#notifications li {
+    background: #fff3e0;
+    color: #d32f2f;
+    border-radius: 18px;
+    padding: 12px 18px;
+    margin-bottom: 10px;
+    font-size: 1.05rem;
+    box-shadow: 0 1px 4px rgba(211,47,47,0.07);
+    font-weight: 600;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+#notifications li .notif-msg {
+    flex: 1 1 auto;
+    text-align: left;
+}
+#notifications li .notif-time {
+    flex: 0 0 auto;
+    color: #888;
+    font-size: 0.95em;
+    text-align: right;
+    margin-left: 16px;
+}
+
+.map-card {
+    min-height: 420px;
+    max-width: 440px;
+    margin: 0 auto;
+}
+.map-embed {
+    width: 100%;
+    height: 350px;
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(211,47,47,0.10);
+    margin-bottom: 18px;
+    border: 1.5px solid #ececec;
+    max-width: 420px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.route-info {
+    font-size: 1.13rem;
+    color: #d32f2f;
+    margin-top: 10px;
+    font-weight: 600;
+}
+
+.comms-card {
+    min-height: 320px;
+}
+.chat-panel {
+    background: #f7f7fa;
+    border-radius: 14px;
+    padding: 14px;
+    min-height: 120px;
+    max-height: 180px;
+    overflow-y: auto;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 4px rgba(211,47,47,0.07);
+}
+.chat-msg {
+    margin-bottom: 10px;
+    padding: 12px 18px;
+    border-radius: 14px;
+    font-size: 1.05rem;
+    box-shadow: 0 1px 4px rgba(211,47,47,0.07);
+}
+.chat-msg.reporter {
+    background: #fff3e0;
+    color: #d32f2f;
+    font-weight: 600;
+}
+.chat-msg.driver {
+    background: #e3f2fd;
+    color: #1976d2;
+    font-weight: 600;
+}
+.chat-msg.hospital {
+    background: #e0f2f1;
+    color: #388e3c;
+    font-weight: 600;
+}
+#chatInput {
+    width: 100%;
+    padding: 14px;
+    border-radius: 14px;
+    border: 2px solid #ececec;
+    font-size: 1.1rem;
+    margin-right: 10px;
+    background: #f7f7fa;
+    color: #d32f2f;
+    transition: border 0.2s;
+    margin-bottom: 10px;
+}
+#chatInput:focus {
+    border: 2px solid #d32f2f;
+    outline: none;
+}
+
+@media (max-width: 1100px) {
+    .dashboard {
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+        padding: 24px 2vw;
+        max-width: 100vw;
+    }
+    .left-panel, .center-panel, .right-panel {
+        min-width: 0;
+        max-width: 100vw;
+        align-items: stretch;
+    }
+    .card {
+        padding: 18px 8px 14px 8px;
+        max-width: 100vw;
+    }
+    .map-card, .map-embed {
+        max-width: 100vw;
+    }
+}
+
+.dashboard {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 32px;
+    padding: 40px 2vw 32px 2vw;
+    max-width: 1100px;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+.left-panel, .center-panel, .right-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    flex: 1 1 320px;
+    min-width: 300px;
+    max-width: 340px;
+    align-items: center;
+}
+.center-panel {
+    flex: 2 1 500px;
+    min-width: 350px;
+    max-width: 480px;
+    align-items: center;
+}
+.center-panel {
+    flex: 2 1 500px;
+}
+.card {
+    background: #fff;
+    border-radius: 28px;
+    box-shadow: 0 4px 24px rgba(0,188,212,0.10), 0 1.5px 4px rgba(0,151,167,0.08);
+    padding: 28px 24px 22px 24px;
+    margin-bottom: 0;
+    transition: box-shadow 0.2s, transform 0.2s;
+    border: 2px solid #e0f7fa;
+    width: 100%;
+    max-width: 340px;
+    box-sizing: border-box;
+}
+.card:hover {
+    box-shadow: 0 8px 32px rgba(0,188,212,0.13), 0 2px 8px rgba(0,151,167,0.10);
+    transform: translateY(-2px) scale(1.01);
+}
+.card h2 {
+    margin-top: 0;
+    font-size: 1.2rem;
+    margin-bottom: 14px;
+    color: #00bcd4;
+    letter-spacing: 0.5px;
+}
+.report-card button, .comms-card button {
+    margin-right: 10px;
+    margin-bottom: 10px;
+    padding: 16px 0;
+    width: 100%;
+    background: #ff9800;
+    color: #fff;
+    border: none;
+    border-radius: 24px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(255,152,0,0.10);
+    transition: background 0.2s, box-shadow 0.2s, transform 0.2s;
+    letter-spacing: 0.5px;
+}
+.report-card button:hover, .comms-card button:hover {
+    background: #fb8c00;
+    box-shadow: 0 4px 16px rgba(255,152,0,0.13);
+    transform: translateY(-1px) scale(1.03);
+}
+.location-input {
+    margin-top: 14px;
+}
+.location-input label {
+    font-weight: 600;
+    margin-right: 8px;
+    color: #1e293b;
+}
+.location-input input {
+    border: 2px solid #b2ebf2;
+    border-radius: 18px;
+    padding: 12px 18px;
+    font-size: 1.1rem;
+    width: 100%;
+    background: #e0f7fa;
+    color: #0097a7;
+    transition: border 0.2s;
+    margin-top: 8px;
+}
+.location-input input:focus {
+    border: 2px solid #00bcd4;
+    outline: none;
+}
+.ambulance-card, .hospital-card, .notifications-card {
+    min-height: 80px;
+}
+#ambulanceStatus, #hospitalStatus {
+    font-size: 1.13rem;
+    color: #334155;
+}
+#notifications {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+#notifications li {
+    background: #fff3e0;
+    color: #ff9800;
+    border-radius: 18px;
+    padding: 12px 18px;
+    margin-bottom: 10px;
+    font-size: 1.05rem;
+    box-shadow: 0 1px 4px rgba(255,152,0,0.07);
+    font-weight: 600;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+#notifications li .notif-msg {
+    flex: 1 1 auto;
+    text-align: left;
+}
+#notifications li .notif-time {
+    flex: 0 0 auto;
+    color: #888;
+    font-size: 0.95em;
+    text-align: right;
+    margin-left: 16px;
+}
+.map-card {
+    min-height: 420px;
+    max-width: 440px;
+    margin: 0 auto;
+}
+.map-embed {
+    width: 100%;
+    height: 350px;
+    border-radius: 28px;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(0,188,212,0.10);
+    margin-bottom: 18px;
+    border: 2px solid #e0f7fa;
+    max-width: 420px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.route-info {
+    font-size: 1.13rem;
+    color: #00bcd4;
+    margin-top: 10px;
+    font-weight: 600;
+}
+.comms-card {
+    min-height: 320px;
+}
+#chatInput {
+    width: 100%;
+    padding: 14px;
+    border-radius: 24px;
+    border: 2px solid #b2ebf2;
+    font-size: 1.1rem;
+    margin-right: 10px;
+    background: #e0f7fa;
+    color: #0097a7;
+    transition: border 0.2s;
+    margin-bottom: 10px;
+}
+#chatInput:focus {
+    border: 2px solid #00bcd4;
+    outline: none;
+}
+.chat-panel {
+    background: #e0f7fa;
+    border-radius: 24px;
+    padding: 14px;
+    min-height: 120px;
+    max-height: 180px;
+    overflow-y: auto;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 4px rgba(0,188,212,0.07);
+}
+.chat-msg {
+    margin-bottom: 10px;
+    padding: 12px 18px;
+    border-radius: 18px;
+    font-size: 1.05rem;
+    box-shadow: 0 1px 4px rgba(0,188,212,0.07);
+}
+.chat-msg.reporter {
+    background: #fff3e0;
+    color: #ff9800;
+    font-weight: 600;
+}
+.chat-msg.driver {
+    background: #b2ebf2;
+    color: #0097a7;
+    font-weight: 600;
+}
+.chat-msg.hospital {
+    background: #e1bee7;
+    color: #6a1b9a;
+    font-weight: 600;
+}
+#chatInput {
+    width: 70%;
+    padding: 10px;
+    border-radius: 7px;
+    border: 1.5px solid #c7d2fe;
+    font-size: 1rem;
+    margin-right: 10px;
+    background: #f1f5f9;
+    color: #1e293b;
+    transition: border 0.2s;
+}
+#chatInput:focus {
+    border: 1.5px solid #2563eb;
+    outline: none;
+}
+@media (max-width: 1100px) {
+    .dashboard {
+        flex-direction: column;
+        align-items: center;
+        gap: 18px;
+        padding: 18px 2vw;
+        max-width: 100vw;
+    }
+    .left-panel, .center-panel, .right-panel {
+        min-width: 0;
+        max-width: 100vw;
+        align-items: stretch;
+    }
+    .card {
+        padding: 18px 8px 14px 8px;
+        max-width: 100vw;
+    }
+    .map-card, .map-embed {
+        max-width: 100vw;
+    }
+}
+/* Dashboard Layout */
+.dashboard {
+    display: flex;
+    gap: 32px;
+    padding: 32px 2vw;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+.left-panel, .center-panel, .right-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    flex: 1 1 320px;
+    min-width: 320px;
+}
+.center-panel {
+    flex: 2 1 500px;
+}
+.card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(60,72,88,0.08), 0 1.5px 4px rgba(60,72,88,0.06);
+    padding: 28px 24px 20px 24px;
+    margin-bottom: 0;
+}
+.card h2 {
+    margin-top: 0;
+    font-size: 1.3rem;
+    margin-bottom: 16px;
+}
+.report-card button, .comms-card button {
+    margin-right: 10px;
+    margin-bottom: 10px;
+    padding: 10px 18px;
+    background: #2563eb;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.report-card button:hover, .comms-card button:hover {
+    background: #1d4ed8;
+}
+.location-input {
+    margin-top: 12px;
+}
+.location-input label {
+    font-weight: 600;
+    margin-right: 8px;
+}
+.location-input input {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 6px 10px;
+    font-size: 1rem;
+    width: 180px;
+}
+.ambulance-card, .hospital-card, .notifications-card {
+    min-height: 80px;
+}
+#ambulanceStatus, #hospitalStatus {
+    font-size: 1.1rem;
+    color: #444;
+}
+#notifications {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+#notifications li {
+    background: #e0f2fe;
+    color: #0369a1;
+    border-radius: 6px;
+    padding: 8px 12px;
+    margin-bottom: 8px;
+    font-size: 1rem;
+}
+.map-card {
+    min-height: 420px;
+}
+.map-embed {
+    width: 100%;
+    height: 350px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(60,72,88,0.10);
+    margin-bottom: 16px;
+}
+.route-info {
+    font-size: 1.1rem;
+    color: #059669;
+    margin-top: 8px;
+}
+.comms-card {
+    min-height: 320px;
+}
+.chat-panel {
+    background: #f3f4f6;
+    border-radius: 8px;
+    padding: 12px;
+    min-height: 120px;
+    max-height: 180px;
+    overflow-y: auto;
+    margin-bottom: 10px;
+}
+.chat-msg {
+    margin-bottom: 8px;
+    padding: 7px 12px;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+.chat-msg.reporter {
+    background: #fef9c3;
+    color: #a16207;
+}
+.chat-msg.driver {
+    background: #d1fae5;
+    color: #047857;
+}
+.chat-msg.hospital {
+    background: #e0e7ff;
+    color: #3730a3;
+}
+#chatInput {
+    width: 70%;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    font-size: 1rem;
+    margin-right: 8px;
+}
+@media (max-width: 1100px) {
+    .dashboard {
+        flex-direction: column;
+        gap: 18px;
+        padding: 18px 2vw;
+    }
+    .left-panel, .center-panel, .right-panel {
+        min-width: 0;
+    }
+}
+/* Professional Live Location Card Styles */
+.location-card {
+    max-width: 420px;
+    margin: 60px auto;
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 4px 24px rgba(60,72,88,0.08), 0 1.5px 4px rgba(60,72,88,0.06);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 48px 32px 40px 32px;
+}
+.location-icon {
+    margin-bottom: 24px;
+}
+.location-content h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+    color: #22223b;
+    text-align: center;
+}
+.location-desc {
+    color: #555;
+    font-size: 1.1rem;
+    text-align: center;
+    line-height: 1.6;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    background: #f7f9fb;
+    color: #22223b;
+}
+
+
+header {
+    background: #e53935;
+    color: #fff;
+    text-align: center;
+    padding: 24px 0 18px 0;
+    box-shadow: 0 2px 8px rgba(229,57,53,0.08);
+}
+
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+    padding: 32px 5vw;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+.map-section, .info-section {
+    flex: 1 1 350px;
+    min-width: 320px;
+    padding: 0 12px;
+}
+
+
+.info-section {
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 4px 24px rgba(60,72,88,0.08), 0 1.5px 4px rgba(60,72,88,0.06);
+    padding: 40px 32px 32px 32px;
+    margin-top: 24px;
+    max-width: 350px;
+    height: fit-content;
+}
+
+.info-section h2 {
+    margin-top: 0;
+    font-size: 1.5rem;
+    margin-bottom: 18px;
+}
+
+.info-section p {
+    font-size: 1.1rem;
+    margin: 10px 0;
+}
+
+.info-section button {
+    padding: 12px 28px;
+    background: #059669;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 18px;
+    transition: background 0.2s;
+}
+.info-section button:hover {
+    background: #047857;
+}
+
+button {
+    padding: 10px;
+    background: green;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
